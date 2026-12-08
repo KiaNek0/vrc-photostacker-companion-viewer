@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+stacker_viewer.db
+stacker_viewer_config.json
+stacker_viewer.log
+.thumbs/
+aliases.txt
